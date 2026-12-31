@@ -1,0 +1,57 @@
+{
+  "name": "@jsdevlab/statemachine",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsdevlab/statemachine.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "README.md", "README.zh-CN.md"],
+  "scripts": {
+    "build": "rslib",
+    "changeset": "changeset",
+    "check": "biome check --write",
+    "dev": "rslib --watch",
+    "format": "biome format --write",
+    "prepare": "simple-git-hooks",
+    "release": "changeset publish",
+    "test": "tsc --noEmit && rstest run",
+    "test:all": "pnpm test && pnpm test:browser",
+    "test:browser": "rstest run --browser.enabled",
+    "test:watch": "rstest watch",
+    "version": "changeset version"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm check",
+    "pre-push": "pnpm format"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/cli": "^3.0.1",
+    "@rslib/core": "^1.1.4",
+    "@rstest/adapter-rslib": "^1.0.0",
+    "@rstest/core": "^1.0.0",
+    "@types/node": "^26.6.12",
+    "simple-git-hooks": "^2.14.0",
+    "typescript": "^7.0.2"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=24.19.0 <27.0.0",
+      "onFail": "download"
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
