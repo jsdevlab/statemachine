@@ -102,10 +102,12 @@ console.log(machine.status);
 pnpm install
 pnpm test                                      # typecheck src and run tests
 pnpm exec tsc --noEmit -p tests/tsconfig.json  # typecheck tests and type contracts
+pnpm exec playwright install chromium          # first time only: install the browser binary
+pnpm test:browser                              # run tests in Chromium via Playwright
 pnpm build                                     # build ESM bundle and declarations
 pnpm check                                     # lint and format with Biome
 ```
 
 ## License
 
-No license is specified in this repository.
+[MIT](LICENSE)

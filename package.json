@@ -1,10 +1,22 @@
 {
   "name": "@jsdevlab/statemachine",
   "version": "1.0.0",
+  "description": "A type-safe, synchronous TypeScript state machine for modeling application workflows with typed events, guards, and snapshots.",
+  "keywords": [
+    "state-machine",
+    "statechart",
+    "typescript",
+    "finite-state-machine",
+    "workflow",
+    "spring-statemachine",
+    "fsm",
+    "esm"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/jsdevlab/statemachine.git"
   },
+  "license": "MIT",
   "type": "module",
   "exports": {
     ".": {
@@ -13,7 +25,7 @@
     }
   },
   "types": "./dist/index.d.ts",
-  "files": ["dist", "README.md", "README.zh-CN.md"],
+  "files": ["dist", "README.md", "README.zh-CN.md", "LICENSE"],
   "scripts": {
     "build": "rslib",
     "changeset": "changeset",
@@ -38,8 +50,10 @@
     "@changesets/cli": "^3.0.1",
     "@rslib/core": "^1.1.4",
     "@rstest/adapter-rslib": "^1.0.0",
+    "@rstest/browser": "1.0.1",
     "@rstest/core": "^1.0.0",
     "@types/node": "^26.6.12",
+    "playwright": "^1.66.1",
     "simple-git-hooks": "^2.14.0",
     "typescript": "^7.0.2"
   },

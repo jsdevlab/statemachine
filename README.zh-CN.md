@@ -102,10 +102,12 @@ console.log(machine.status);
 pnpm install
 pnpm test                                      # src 类型检查 + 运行测试
 pnpm exec tsc --noEmit -p tests/tsconfig.json  # tests 与类型契约检查
+pnpm exec playwright install chromium          # 仅首次：安装浏览器二进制
+pnpm test:browser                              # 使用 Playwright 在 Chromium 中运行测试
 pnpm build                                     # 构建 ESM 产物与类型声明
 pnpm check                                     # 使用 Biome 检查并格式化
 ```
 
 ## 许可证
 
-本仓库尚未指定许可证。
+[MIT](LICENSE)
