@@ -29,6 +29,7 @@ jobs:
       - name: Install pnpm and Node.js and Install dependencies
         uses: pnpm/setup@fa36a5ef7dcdefc3a7cb25655c122e00cf6e636e # v3.1.2
         with:
+          version: "12.27.0"
           cache: true
 
       - run: node --version
@@ -55,6 +56,7 @@ jobs:
       - name: Install pnpm and Node.js and Install dependencies
         uses: pnpm/setup@fa36a5ef7dcdefc3a7cb25655c122e00cf6e636e # v3.1.2
         with:
+          version: "12.27.0"
           cache: true
 
       - run: node --version
@@ -80,6 +82,7 @@ jobs:
       - name: Install pnpm and Node.js and Install dependencies
         uses: pnpm/setup@fa36a5ef7dcdefc3a7cb25655c122e00cf6e636e # v3.1.2
         with:
+          version: "12.27.0"
           cache: true
 
       - run: node --version
@@ -111,6 +114,7 @@ jobs:
       - name: Install pnpm and Node.js
         uses: pnpm/setup@fa36a5ef7dcdefc3a7cb25655c122e00cf6e636e # v3.1.2
         with:
+          version: "12.27.0"
           cache: true
 
       # No custom `script`: when one is set, changesets/action/publish ignores the

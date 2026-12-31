@@ -1,7 +1,6 @@
 {
   "name": "@jsdevlab/statemachine",
   "version": "1.0.0",
-  "packageManager": "pnpm@13.0.0-alpha.1+sha512.c9a735836e8b18cfd1623c3fc962b7d025918e9c73c036956ba2de6577c8099e1ba0f7bb5b585f4c7f27c0633eef2d5251f92e09083f046bba0bf03b81088bb8",
   "description": "A type-safe, synchronous TypeScript state machine for modeling application workflows with typed events, guards, and snapshots.",
   "keywords": [
     "state-machine",
@@ -26,12 +25,7 @@
     }
   },
   "types": "./dist/index.d.ts",
-  "files": [
-    "dist",
-    "README.md",
-    "README.zh-CN.md",
-    "LICENSE"
-  ],
+  "files": ["dist", "README.md", "README.zh-CN.md", "LICENSE"],
   "scripts": {
     "build": "rslib",
     "changeset": "changeset",
